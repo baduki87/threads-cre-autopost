@@ -3344,6 +3344,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-11-28T23:19:44+09:00",
+      "key": "question-진짜매수자-2026-11-28",
+      "title": "[진짜매수자] 건물 매수 전화에서 진짜 손님을 가려내는 첫 마디",
+      "url": "",
+      "post_id": "17920683042547071",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
