@@ -3361,6 +3361,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-11-29T02:34:02+09:00",
+      "key": "fallback-대장읽기-2026-11-29",
+      "title": "[대장읽기] 상가빌딩 계약 전 건축물대장에서 볼 항목",
+      "url": "",
+      "post_id": "18351339994249860",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "42681007-7564-81d0-95f0-db4bba2a9c1c",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
