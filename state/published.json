@@ -3378,6 +3378,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-11-29T23:18:04+09:00",
+      "key": "question-첫건물망설임-2026-11-29",
+      "title": "[첫건물망설임] 첫 꼬마빌딩 계약 직전 가장 오래 멈칫하는 순간",
+      "url": "",
+      "post_id": "18067108340716865",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
