@@ -3395,6 +3395,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-11-30T02:53:05+09:00",
+      "key": "fallback-AI하루정리-2026-11-30",
+      "title": "[AI하루정리] 하루 메모를 AI로 정리해 내일 할 일로 바꾸는 법",
+      "url": "",
+      "post_id": "18033023252876948",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "42781007-7564-81a9-92dd-f1123cf5aaee",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
