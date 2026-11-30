@@ -3429,6 +3429,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-01T07:37:20+09:00",
+      "key": "fallback-빌딩오해-2026-12-01",
+      "title": "[빌딩오해] 토지이음 '도시계획시설' 칸, 그냥 길에 접했다는 뜻 아님",
+      "url": "",
+      "post_id": "18025332497730853",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "42881007-7564-812c-9c90-c82e61534cf8",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
