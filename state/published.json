@@ -3412,6 +3412,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-01T01:57:39+09:00",
+      "key": "question-건물관리-2026-12-01",
+      "title": "[건물관리] 상가건물 관리에서 가장 손이 많이 가는 일",
+      "url": "",
+      "post_id": "17943270270403532",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
