@@ -3446,6 +3446,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-02T08:55:13+09:00",
+      "key": "question-1층공실-2026-12-02",
+      "title": "[1층공실] 1층 공실 상가를 해결하는 순서",
+      "url": "",
+      "post_id": "18133242178909300",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
