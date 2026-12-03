@@ -3497,6 +3497,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-03T20:37:38+09:00",
+      "key": "fallback-건물주질문-2026-12-03",
+      "title": "[건물주질문] 건물 매수할 때 매도인에게 꼭 물어봐야 하는 서류에 안 나오는 세 가지",
+      "url": "",
+      "post_id": "18076082741787543",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "42b81007-7564-81ed-aa5f-e0605b2bcfa7",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
