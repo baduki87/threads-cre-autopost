@@ -3514,6 +3514,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-04T15:00:17+09:00",
+      "key": "question-임차인연락-2026-12-04",
+      "title": "[임차인연락] 상가 임대차에서 임차인의 직접 연락에 대한 통념",
+      "url": "",
+      "post_id": "18152589979563420",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
