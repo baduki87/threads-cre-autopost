@@ -3531,6 +3531,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-05T03:00:13+09:00",
+      "key": "fallback-AI말로적기-2026-12-05",
+      "title": "[AI말로적기] 건물 앞에서 말로 남긴 음성 메모는 어떻게 정리할까",
+      "url": "",
+      "post_id": "18000961527107021",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "42c81007-7564-816a-b900-ccd542752fc6",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
