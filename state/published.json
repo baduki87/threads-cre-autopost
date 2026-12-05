@@ -3548,6 +3548,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-05T23:22:08+09:00",
+      "key": "question-렌트롤첫줄-2026-12-05",
+      "title": "[렌트롤첫줄] 빌딩 매수 검토할 때 렌트롤에서 가장 먼저 확인하는 칸",
+      "url": "",
+      "post_id": "17938509300410535",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
