@@ -3599,6 +3599,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-07T02:54:06+09:00",
+      "key": "fallback-AI블로그초안-2026-12-07",
+      "title": "[AI블로그초안] 부동산 정책 글 초안 맡긴 뒤 사람이 거르는 작업",
+      "url": "",
+      "post_id": "18136334983825743",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "42e81007-7564-81fd-9256-c3f59d26bebe",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
