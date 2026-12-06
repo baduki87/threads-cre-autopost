@@ -3582,6 +3582,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-06T23:25:07+09:00",
+      "key": "question-공실대응-2026-12-06",
+      "title": "[공실대응] 공실 나면 여러 부동산에 동시에 뿌려야 한다는 이야기",
+      "url": "",
+      "post_id": "18377055757245109",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
