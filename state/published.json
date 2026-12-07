@@ -3616,6 +3616,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-08T01:59:09+09:00",
+      "key": "question-건물주첫만남-2026-12-08",
+      "title": "[건물주첫만남] 건물주와의 첫 미팅에서 오간 대화",
+      "url": "",
+      "post_id": "18122002694468416",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
