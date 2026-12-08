@@ -3667,6 +3667,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-09T06:23:58+09:00",
+      "key": "fallback-AI건축물대장-2026-12-09",
+      "title": "[AI건축물대장] 건축물대장 AI 요약 시 누락 항목 찾는 방법",
+      "url": "",
+      "post_id": "17966273105997034",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "43081007-7564-81d1-a2b9-d14c0c7acfee",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
