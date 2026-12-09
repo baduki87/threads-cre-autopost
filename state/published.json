@@ -3684,6 +3684,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-10T03:58:31+09:00",
+      "key": "question-건물주바람-2026-12-10",
+      "title": "[건물주바람] 건물주와 중개사 사이의 신뢰가 생기는 순간",
+      "url": "",
+      "post_id": "18135694018704240",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
