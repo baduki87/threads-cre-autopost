@@ -3562,9 +3562,9 @@
       "shape": "경험",
       "notion_page": "",
       "dry_run": false,
-      "views": null,
-      "likes": null,
-      "replies": null
+      "views": 93,
+      "likes": 0,
+      "replies": 0
     },
     {
       "date": "2026-12-06T03:00:48+09:00",
@@ -3579,9 +3579,9 @@
       "shape": "번호목록",
       "notion_page": "42d81007-7564-8116-a9c5-ebadcd201a50",
       "dry_run": false,
-      "views": null,
-      "likes": null,
-      "replies": null
+      "views": 320,
+      "likes": 1,
+      "replies": 1
     },
     {
       "date": "2026-12-06T23:25:07+09:00",
