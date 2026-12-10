@@ -3701,6 +3701,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-10T09:06:32+09:00",
+      "key": "fallback-첫건물실수-2026-12-10",
+      "title": "[첫건물실수] 경계측량은 잔금 치른 뒤에 해도 되는가",
+      "url": "",
+      "post_id": "17981342901151099",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "43181007-7564-8123-92e6-f922f49db7a4",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
