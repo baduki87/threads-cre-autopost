@@ -3718,6 +3718,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-11T05:53:35+09:00",
+      "key": "question-빌딩공동중개-2026-12-11",
+      "title": "[빌딩공동중개] 빌딩 공동중개에서 판이 깨지는 자리",
+      "url": "",
+      "post_id": "17915641398569020",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
