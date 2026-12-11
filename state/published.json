@@ -3752,6 +3752,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-12T06:58:41+09:00",
+      "key": "question-임대현수막-2026-12-12",
+      "title": "[임대현수막] 건물 외벽에 걸린 임대 현수막",
+      "url": "",
+      "post_id": "18655931845036019",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
