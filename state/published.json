@@ -3735,6 +3735,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-11T11:39:23+09:00",
+      "key": "fallback-AI매물장-2026-12-11",
+      "title": "[AI매물장] 건물 매물 메모, AI로 매물장 바로 정리되나",
+      "url": "",
+      "post_id": "18114315437264740",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "43381007-7564-81b0-93c3-e651b77e081f",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
