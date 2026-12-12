@@ -3769,6 +3769,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-12T11:30:17+09:00",
+      "key": "fallback-건물세금용어-2026-12-12",
+      "title": "[건물세금용어] 상가건물 매매 포괄양도양수 체크 지점",
+      "url": "",
+      "post_id": "18129692092681567",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "43481007-7564-8175-b08d-e27e86afe32e",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
