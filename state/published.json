@@ -3786,6 +3786,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-13T05:44:21+09:00",
+      "key": "question-건물첫눈-2026-12-13",
+      "title": "[건물첫눈] 건물 임장 갈 때 옥상부터 올라가야 한다는 말",
+      "url": "",
+      "post_id": "17919229929518142",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
