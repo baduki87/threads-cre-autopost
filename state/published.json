@@ -3803,6 +3803,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-13T10:12:06+09:00",
+      "key": "fallback-AI법조문찾기-2026-12-13",
+      "title": "[AI법조문찾기] 손님 일상어를 관련 법 조문으로 찾는 순서",
+      "url": "",
+      "post_id": "18108641300560522",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "43481007-7564-812c-98d6-df05fcfc4a42",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
