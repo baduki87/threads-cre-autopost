@@ -3820,6 +3820,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-14T04:55:55+09:00",
+      "key": "question-임차인바람-2026-12-14",
+      "title": "[임차인바람] 상가 계약 후 관계를 가르는 사소한 차이",
+      "url": "",
+      "post_id": "18021924065976956",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
