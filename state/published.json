@@ -3698,9 +3698,9 @@
       "shape": "경험",
       "notion_page": "",
       "dry_run": false,
-      "views": null,
-      "likes": null,
-      "replies": null
+      "views": 127,
+      "likes": 1,
+      "replies": 0
     },
     {
       "date": "2026-12-10T09:06:32+09:00",
@@ -3715,9 +3715,9 @@
       "shape": "문답",
       "notion_page": "43181007-7564-8123-92e6-f922f49db7a4",
       "dry_run": false,
-      "views": null,
-      "likes": null,
-      "replies": null
+      "views": 62,
+      "likes": 0,
+      "replies": 1
     },
     {
       "date": "2026-12-11T05:53:35+09:00",
