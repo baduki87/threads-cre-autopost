@@ -3837,6 +3837,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-14T09:56:17+09:00",
+      "key": "fallback-수익률계산법-2026-12-14",
+      "title": "[수익률계산법] 수익률 계산표 '실투자금' 칸",
+      "url": "",
+      "post_id": "18113286902637737",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "43581007-7564-8146-a248-d083be22782e",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
