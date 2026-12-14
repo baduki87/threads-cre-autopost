@@ -3854,6 +3854,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-15T07:39:49+09:00",
+      "key": "question-낡은건물걱정-2026-12-15",
+      "title": "[낡은건물걱정] 오래된 상가건물 매수 시 상하수도 배관 점검",
+      "url": "",
+      "post_id": "18055872233821282",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
