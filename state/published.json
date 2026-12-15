@@ -3871,6 +3871,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-15T15:40:31+09:00",
+      "key": "fallback-AI빌딩등기부-2026-12-15",
+      "title": "[AI빌딩등기부] 등기부 을구, AI에게 던지는 한 문장",
+      "url": "",
+      "post_id": "18120892859035905",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "43781007-7564-81ba-8c2e-da5e729659f0",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
