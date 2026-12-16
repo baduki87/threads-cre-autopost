@@ -3888,6 +3888,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-16T10:10:37+09:00",
+      "key": "question-주차결정-2026-12-16",
+      "title": "[주차결정] 주차 하나 때문에 결정을 바꾼 순간",
+      "url": "",
+      "post_id": "18659874502002330",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
