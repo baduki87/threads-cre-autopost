@@ -3939,6 +3939,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-17T04:28:37+09:00",
+      "key": "fallback-AI렌트롤-2026-12-17",
+      "title": "[AI렌트롤] 상가 렌트롤 검토는 어디서부터 시작해야 하나?",
+      "url": "",
+      "post_id": "17919166491486279",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "43881007-7564-818b-a729-e80dceaec54d",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
