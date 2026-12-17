@@ -3956,6 +3956,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-17T20:41:33+09:00",
+      "key": "question-첫건물망설임-2026-12-17",
+      "title": "[첫건물망설임] 첫 건물 계약서 쓰기 직전 발길을 잡는 것",
+      "url": "",
+      "post_id": "18087933041726853",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
