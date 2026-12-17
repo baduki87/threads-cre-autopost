@@ -3973,6 +3973,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-18T00:50:29+09:00",
+      "key": "fallback-빌딩오해-2026-12-17",
+      "title": "[빌딩오해] 외관이 깨끗하면 손볼 곳이 없다는 오해",
+      "url": "",
+      "post_id": "18121410497153194",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "43981007-7564-81e7-bbc0-eb4abeff7e87",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
