@@ -3990,6 +3990,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-18T20:19:22+09:00",
+      "key": "question-건물관리-2026-12-18",
+      "title": "[건물관리] 상가건물 관리는 결국 방수와 누수 싸움이라는 말",
+      "url": "",
+      "post_id": "18123365432519448",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
