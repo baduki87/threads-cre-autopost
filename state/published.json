@@ -4007,6 +4007,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-19T00:47:40+09:00",
+      "key": "fallback-AI빌딩질문법-2026-12-18",
+      "title": "[AI빌딩질문법] 빌딩 분석할 때 AI 답변 수준을 바꾸는 조건",
+      "url": "",
+      "post_id": "17996241242861460",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "43a81007-7564-81a6-b4dc-f655dabc0f5d",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
