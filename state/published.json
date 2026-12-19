@@ -4041,6 +4041,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-20T00:00:27+09:00",
+      "key": "fallback-건물주질문-2026-12-19",
+      "title": "[건물주질문] 확인설명서 [누수] 칸, 건물주에게 던질 한마디",
+      "url": "",
+      "post_id": "18176487172461092",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "43b81007-7564-8144-9d5f-f849c4d55ee2",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
