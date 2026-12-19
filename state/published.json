@@ -4024,6 +4024,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-19T19:46:30+09:00",
+      "key": "question-1층공실-2026-12-19",
+      "title": "[1층공실] 길가에 1층만 오래 비어 있는 건물",
+      "url": "",
+      "post_id": "18514185994109876",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
