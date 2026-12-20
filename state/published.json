@@ -4075,6 +4075,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-21T00:16:29+09:00",
+      "key": "fallback-AI쇼츠편집-2026-12-20",
+      "title": "[AI쇼츠편집] 영상 대본에서 30초 내로 끝나는 구간 세 곳만 골라줘",
+      "url": "",
+      "post_id": "18125235052743751",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "43c81007-7564-814d-af07-f4a838f2e8a4",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
