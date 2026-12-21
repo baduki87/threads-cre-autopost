@@ -4092,6 +4092,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-21T22:01:24+09:00",
+      "key": "question-건물주첫만남-2026-12-21",
+      "title": "[건물주첫만남] 중개사와 건물주가 처음 마주앉는 순간",
+      "url": "",
+      "post_id": "18112040669253769",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
