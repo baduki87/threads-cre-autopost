@@ -4109,6 +4109,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-22T03:59:00+09:00",
+      "key": "fallback-대장읽기-2026-12-22",
+      "title": "[대장읽기] 건축물대장은 어디서 떼고 무엇을 확인하는가",
+      "url": "",
+      "post_id": "18160068427523666",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "43d81007-7564-81a3-b9ca-f54082b4b4af",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
