@@ -4126,6 +4126,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-22T21:44:54+09:00",
+      "key": "question-매각계기-2026-12-22",
+      "title": "[매각계기] 빌딩 매각을 결정하는 진짜 이유",
+      "url": "",
+      "post_id": "18083794040412216",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
