@@ -4143,6 +4143,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-23T01:47:36+09:00",
+      "key": "fallback-AI매물장-2026-12-23",
+      "title": "[AI매물장] 빌딩 매물장을 AI로 관리할 때 어떤 항목을 정리하나?",
+      "url": "",
+      "post_id": "17888900925523334",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "43e81007-7564-817d-91e4-d77c94b310d1",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
