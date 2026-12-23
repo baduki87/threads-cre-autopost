@@ -4177,6 +4177,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-24T01:39:08+09:00",
+      "key": "fallback-노후설비-2026-12-23",
+      "title": "[노후설비] 노후 건물 매입 전 현장에서 확인할 4가지 필수 설비",
+      "url": "",
+      "post_id": "18480197899142668",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "43f81007-7564-813e-b036-e969b928777f",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
