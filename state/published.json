@@ -4160,6 +4160,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-23T21:23:44+09:00",
+      "key": "question-건물주바람-2026-12-23",
+      "title": "[건물주바람] 건물주와 중개사의 시선 차이",
+      "url": "",
+      "post_id": "18127725608057489",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
