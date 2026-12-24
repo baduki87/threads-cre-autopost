@@ -4194,6 +4194,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-24T21:27:27+09:00",
+      "key": "question-임차인연락-2026-12-24",
+      "title": "[임차인연락] 임대인과 임차인은 무소식이 제일이라는 말",
+      "url": "",
+      "post_id": "18031736030930361",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
