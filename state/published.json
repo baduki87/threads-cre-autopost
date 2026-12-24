@@ -4211,6 +4211,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-25T01:31:27+09:00",
+      "key": "fallback-AI하루정리-2026-12-24",
+      "title": "[AI하루정리] 퇴근 전 현장 메모와 음성을 업무 목록으로 바꾸는 순서",
+      "url": "",
+      "post_id": "17913405678329731",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "44081007-7564-818d-a372-cf7cb279b735",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
