@@ -4228,6 +4228,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-25T21:13:06+09:00",
+      "key": "question-빌딩공동중개-2026-12-25",
+      "title": "[빌딩공동중개] 빌딩 공동중개 딜이 깨지는 타이밍",
+      "url": "",
+      "post_id": "18066155144537037",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
