@@ -4245,6 +4245,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-26T01:36:53+09:00",
+      "key": "fallback-첫건물실수-2026-12-25",
+      "title": "[첫건물실수] 등기부등본 갑구 '신탁' 표기 한 줄 읽기",
+      "url": "",
+      "post_id": "18118200851164892",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "44181007-7564-8106-80a2-c4e3b3d51ff9",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
