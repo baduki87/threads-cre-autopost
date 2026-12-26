@@ -4279,6 +4279,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-27T00:43:15+09:00",
+      "key": "fallback-AI수익률표-2026-12-26",
+      "title": "[AI수익률표] 건물 수익률 계산 수식 AI 프롬프트 한 줄",
+      "url": "",
+      "post_id": "18125056366959558",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "44281007-7564-81b6-b05c-c4901006afd3",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
