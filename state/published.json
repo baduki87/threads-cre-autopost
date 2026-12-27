@@ -4313,6 +4313,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-28T01:12:07+09:00",
+      "key": "fallback-건물세금용어-2026-12-27",
+      "title": "[건물세금용어] 상가건물 매매 시 포괄양도양수로 계약해도 되는가",
+      "url": "",
+      "post_id": "18031972517925593",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "44381007-7564-812b-80d1-edcf76166562",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
