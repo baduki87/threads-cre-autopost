@@ -4296,6 +4296,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-27T20:48:24+09:00",
+      "key": "question-렌트롤첫줄-2026-12-27",
+      "title": "[렌트롤첫줄] 상가건물 임대차 현황표 첫 줄",
+      "url": "",
+      "post_id": "18128542447932786",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
