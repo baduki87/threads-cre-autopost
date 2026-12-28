@@ -4330,6 +4330,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-28T23:17:46+09:00",
+      "key": "question-공실대응-2026-12-28",
+      "title": "[공실대응] 상가 공실 발생 직후 첫 번째 대응",
+      "url": "",
+      "post_id": "18139995202667413",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "통념확인",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
