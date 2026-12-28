@@ -4347,6 +4347,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-29T05:02:19+09:00",
+      "key": "fallback-AI말로적기-2026-12-29",
+      "title": "[AI말로적기] 건물 보며 걸을 때 현장 메모는 어떻게 남길까",
+      "url": "",
+      "post_id": "17967479613257709",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "문답",
+      "notion_page": "44481007-7564-81c8-bbbb-dce06a57b578",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
