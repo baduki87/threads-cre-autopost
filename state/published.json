@@ -4381,6 +4381,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-30T02:17:35+09:00",
+      "key": "fallback-건물사전조사-2026-12-30",
+      "title": "[건물사전조사] 현장 가기 전 30분 만에 끝내는 건물 사전 조사 순서",
+      "url": "",
+      "post_id": "17965167333275006",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "44581007-7564-816a-a57f-fd94d1a91806",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
