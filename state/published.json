@@ -4415,6 +4415,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-31T02:01:18+09:00",
+      "key": "fallback-AI실거래카드-2026-12-31",
+      "title": "[AI실거래카드] 실거래 카드 이미지를 만들 때 챙기는 것",
+      "url": "",
+      "post_id": "18104616761099942",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "번호목록",
+      "notion_page": "44681007-7564-811b-90ce-e42c986fef1e",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
