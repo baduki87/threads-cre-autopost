@@ -4432,6 +4432,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2026-12-31T22:10:28+09:00",
+      "key": "question-진짜매수자-2026-12-31",
+      "title": "[진짜매수자] 빌딩 매수 문의 전화에서 오가는 첫마디",
+      "url": "",
+      "post_id": "17919440835286499",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
