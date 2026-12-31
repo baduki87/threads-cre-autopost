@@ -4449,6 +4449,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2027-01-01T02:13:40+09:00",
+      "key": "fallback-1층상가보기-2027-01-01",
+      "title": "[1층상가보기] 건물 1층 상가 전면 유리창과 간판 상태부터 살펴본다",
+      "url": "",
+      "post_id": "17963716638017100",
+      "kind": "notion",
+      "type": "방법론",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "44781007-7564-8140-bc39-d4c277cae87b",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
