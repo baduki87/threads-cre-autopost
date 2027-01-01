@@ -4483,6 +4483,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2027-01-02T02:26:41+09:00",
+      "key": "fallback-AI안내문-2027-01-02",
+      "title": "[AI안내문] 안내문 초안 만들 때 AI에 넣는 문장 한 줄",
+      "url": "",
+      "post_id": "18078879041685552",
+      "kind": "notion",
+      "type": "AI활용",
+      "slot": "21",
+      "closer": "",
+      "shape": "한줄읽기",
+      "notion_page": "44881007-7564-81e4-9a17-e727bd43494e",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
