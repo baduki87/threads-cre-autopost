@@ -4500,6 +4500,23 @@
       "views": null,
       "likes": null,
       "replies": null
+    },
+    {
+      "date": "2027-01-02T21:15:34+09:00",
+      "key": "question-건물관리-2027-01-02",
+      "title": "[건물관리] 건물 관리에서 유독 진이 빠지는 일",
+      "url": "",
+      "post_id": "18136317553872376",
+      "kind": "auto",
+      "type": "질문",
+      "slot": "17",
+      "closer": "",
+      "shape": "경험",
+      "notion_page": "",
+      "dry_run": false,
+      "views": null,
+      "likes": null,
+      "replies": null
     }
   ],
   "series": {
